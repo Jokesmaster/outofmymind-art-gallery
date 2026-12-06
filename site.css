@@ -14,3 +14,106 @@
 @media(max-width:480px){.hero h1{font-size:74px}.hero-visual{height:94vw;min-height:390px}.intro-strip{font-size:7.4px}.work-heading-row h2{font-size:57px}.gallery-filters{gap:17px}.filter{font-size:8px}.artwork-grid{grid-template-columns:1fr;gap:39px}.artwork-image{aspect-ratio:3/3.6}.artwork-info h3{font-size:32px}.feature-text h2{font-size:60px}.artist-copy h2{font-size:102px}.contact-top span:last-child{display:none}.contact-content h2{font-size:63px}.site-footer{gap:12px}.site-footer p{order:3;flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 [hidden]{display:none!important}
+
+/* Ray Aponte - Behind the Art Interview */
+
+.ra-interview {
+    padding: 110px 5vw 120px;
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+}
+
+.ra-interview-header {
+    margin-top: 55px;
+    max-width: 850px;
+}
+
+.ra-interview-header h2 {
+    font-family: var(--display);
+    font-size: clamp(58px, 7vw, 105px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -.04em;
+    color: var(--bright);
+    margin: 10px 0 30px;
+}
+
+.ra-interview-header h2 em {
+    color: #aaa39a;
+    font-weight: 400;
+}
+
+.ra-interview-header > p:last-child {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 580px;
+}
+
+.ra-interview-questions {
+    max-width: 950px;
+    margin-top: 65px;
+}
+
+.ra-interview-item {
+    border-top: 1px solid var(--line);
+    padding: 38px 0 45px;
+}
+
+.ra-interview-number {
+    display: block;
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: .18em;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.ra-interview-item h3 {
+    font-family: var(--display);
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--bright);
+    margin-bottom: 22px;
+}
+
+.ra-interview-item p {
+    color: #aca69e;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin-bottom: 16px;
+}
+
+/* Interview Mobile Layout */
+
+@media (max-width: 740px) {
+    .ra-interview {
+        padding: 80px 5vw 90px;
+    }
+
+    .ra-interview-header {
+        margin-top: 35px;
+    }
+
+    .ra-interview-header h2 {
+        font-size: clamp(48px, 12vw, 72px);
+    }
+
+    .ra-interview-questions {
+        margin-top: 45px;
+    }
+
+    .ra-interview-item {
+        padding: 30px 0 36px;
+    }
+
+    .ra-interview-item h3 {
+        font-size: 30px;
+    }
+
+    .ra-interview-item p {
+        font-size: 14px;
+    }
+}
